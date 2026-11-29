@@ -1,0 +1,22 @@
+#JSGF V1.0 UTF-8 tr;
+
+// Calls and messages (v2).
+// - "ara" takes an accusative object ("Ayşe'yi ara"); the light-verb
+//   alternatives "telefon et / telefon aç / arama yap" take a dative
+//   ("Ayşe'ye telefon et"), as do all message verbs.
+// - The verb may come first in a message request ("mesaj gönder Can'a").
+grammar call;
+import <lexicon.*>;
+
+<please> = lütfen;
+<msgn> = mesaj | sms;
+
+public <call> = (
+    [<please>] [bana] <contact_acc> [hemen] <v_call> [<please>]
+  | [<please>] <contact_dat> [hemen] [bir] <v_phone> [<please>]
+) {intent=call};
+
+public <message> = (
+    [<please>] <contact_dat> [hemen] [bir] <msgn> <v_msg> [<please>]
+  | <msgn> <v_msg> <contact_dat>
+) {intent=message};

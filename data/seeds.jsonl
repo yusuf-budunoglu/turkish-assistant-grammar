@@ -1,0 +1,59 @@
+{"grammar": "alarm", "rule": "alarm", "text": "alarmı sabah saat on buçuğa kur", "norm": "alarmı sabah saat on buçuğa kur", "intent": "set_alarm", "slots": {"part": "morning", "hour": "10:30"}, "id": "s000", "split": "dev"}
+{"grammar": "alarm", "rule": "alarm", "text": "bugün öğlen saat altıya alarm kur", "norm": "bugün öğlen saat altıya alarm kur", "intent": "set_alarm", "slots": {"day": "today", "part": "noon", "hour": "6"}, "id": "s001", "split": "test"}
+{"grammar": "alarm", "rule": "alarm", "text": "alarmı bugün saat on bire kur", "norm": "alarmı bugün saat on bire kur", "intent": "set_alarm", "slots": {"day": "today", "hour": "11"}, "id": "s002", "split": "test"}
+{"grammar": "alarm", "rule": "alarm", "text": "beni akşam saat onda uyandır", "norm": "beni akşam saat onda uyandır", "intent": "set_alarm", "slots": {"part": "evening", "hour": "10"}, "id": "s003", "split": "dev"}
+{"grammar": "alarm", "rule": "alarm", "text": "öğlen saat bir buçuğa alarm kur", "norm": "öğlen saat bir buçuğa alarm kur", "intent": "set_alarm", "slots": {"part": "noon", "hour": "1:30"}, "id": "s004", "split": "test"}
+{"grammar": "alarm", "rule": "alarm", "text": "akşam saat ikiye alarm kur", "norm": "akşam saat ikiye alarm kur", "intent": "set_alarm", "slots": {"part": "evening", "hour": "2"}, "id": "s005", "split": "dev"}
+{"grammar": "alarm", "rule": "alarm", "text": "beni yarın akşam saat birde uyandır", "norm": "beni yarın akşam saat birde uyandır", "intent": "set_alarm", "slots": {"day": "tomorrow", "part": "evening", "hour": "1"}, "id": "s006", "split": "test"}
+{"grammar": "alarm", "rule": "alarm", "text": "alarmı yarın öğlen saat on bire kur", "norm": "alarmı yarın öğlen saat on bire kur", "intent": "set_alarm", "slots": {"day": "tomorrow", "part": "noon", "hour": "11"}, "id": "s007", "split": "test"}
+{"grammar": "alarm", "rule": "alarm", "text": "bugün saat bire alarm kur", "norm": "bugün saat bire alarm kur", "intent": "set_alarm", "slots": {"day": "today", "hour": "1"}, "id": "s008", "split": "dev"}
+{"grammar": "alarm", "rule": "alarm", "text": "alarmı akşam saat sekize kur", "norm": "alarmı akşam saat sekize kur", "intent": "set_alarm", "slots": {"part": "evening", "hour": "8"}, "id": "s009", "split": "dev"}
+{"grammar": "alarm", "rule": "alarm", "text": "beni saat on birde uyandır", "norm": "beni saat on birde uyandır", "intent": "set_alarm", "slots": {"hour": "11"}, "id": "s010", "split": "dev"}
+{"grammar": "alarm", "rule": "alarm", "text": "öğlen saat altı buçuğa alarm kur", "norm": "öğlen saat altı buçuğa alarm kur", "intent": "set_alarm", "slots": {"part": "noon", "hour": "6:30"}, "id": "s011", "split": "test"}
+{"grammar": "alarm", "rule": "alarm", "text": "alarmı yarın sabah saat sekiz buçuğa kur", "norm": "alarmı yarın sabah saat sekiz buçuğa kur", "intent": "set_alarm", "slots": {"day": "tomorrow", "part": "morning", "hour": "8:30"}, "id": "s012", "split": "dev"}
+{"grammar": "alarm", "rule": "alarm", "text": "yarın sabah saat iki buçuğa alarm kur", "norm": "yarın sabah saat iki buçuğa alarm kur", "intent": "set_alarm", "slots": {"day": "tomorrow", "part": "morning", "hour": "2:30"}, "id": "s013", "split": "test"}
+{"grammar": "weather", "rule": "weather", "text": "Gaziantep'te hava nasıl", "norm": "gaziantepte hava nasıl", "intent": "weather", "slots": {"city": "Gaziantep"}, "id": "s014", "split": "test"}
+{"grammar": "weather", "rule": "weather", "text": "bugün Kars'ta hava nasıl", "norm": "bugün karsta hava nasıl", "intent": "weather", "slots": {"day": "today", "city": "Kars"}, "id": "s015", "split": "test"}
+{"grammar": "weather", "rule": "weather", "text": "yarın Varşova'da hava nasıl olacak", "norm": "yarın varşovada hava nasıl olacak", "intent": "weather", "slots": {"day": "tomorrow", "city": "Varşova"}, "id": "s016", "split": "dev"}
+{"grammar": "weather", "rule": "weather", "text": "yarın Bodrum'da hava nasıl olacak", "norm": "yarın bodrumda hava nasıl olacak", "intent": "weather", "slots": {"day": "tomorrow", "city": "Bodrum"}, "id": "s017", "split": "test"}
+{"grammar": "weather", "rule": "weather", "text": "bugün Ankara'da hava nasıl", "norm": "bugün ankarada hava nasıl", "intent": "weather", "slots": {"day": "today", "city": "Ankara"}, "id": "s018", "split": "test"}
+{"grammar": "weather", "rule": "weather", "text": "hafta sonu Van'da hava nasıl", "norm": "hafta sonu vanda hava nasıl", "intent": "weather", "slots": {"day": "weekend", "city": "Van"}, "id": "s019", "split": "test"}
+{"grammar": "weather", "rule": "weather", "text": "bugün Muş'ta hava nasıl", "norm": "bugün muşta hava nasıl", "intent": "weather", "slots": {"day": "today", "city": "Muş"}, "id": "s020", "split": "dev"}
+{"grammar": "weather", "rule": "weather", "text": "Bursa için bugün hava durumu", "norm": "bursa için bugün hava durumu", "intent": "weather", "slots": {"city": "Bursa", "day": "today"}, "id": "s021", "split": "dev"}
+{"grammar": "weather", "rule": "weather", "text": "yarın Rize'de hava nasıl olacak", "norm": "yarın rizede hava nasıl olacak", "intent": "weather", "slots": {"day": "tomorrow", "city": "Rize"}, "id": "s022", "split": "dev"}
+{"grammar": "weather", "rule": "weather", "text": "Varşova'da hava nasıl", "norm": "varşovada hava nasıl", "intent": "weather", "slots": {"city": "Varşova"}, "id": "s023", "split": "dev"}
+{"grammar": "weather", "rule": "rain", "text": "Varşova'da yağmur yağacak mı", "norm": "varşovada yağmur yağacak mı", "intent": "rain_check", "slots": {"city": "Varşova"}, "id": "s024", "split": "dev"}
+{"grammar": "weather", "rule": "rain", "text": "hafta sonu Rize'de yağmur yağacak mı", "norm": "hafta sonu rizede yağmur yağacak mı", "intent": "rain_check", "slots": {"day": "weekend", "city": "Rize"}, "id": "s025", "split": "test"}
+{"grammar": "weather", "rule": "rain", "text": "Sivas'ta yağmur yağacak mı", "norm": "sivasta yağmur yağacak mı", "intent": "rain_check", "slots": {"city": "Sivas"}, "id": "s026", "split": "test"}
+{"grammar": "weather", "rule": "rain", "text": "yarın Eskişehir'de yağmur yağacak mı", "norm": "yarın eskişehirde yağmur yağacak mı", "intent": "rain_check", "slots": {"day": "tomorrow", "city": "Eskişehir"}, "id": "s027", "split": "dev"}
+{"grammar": "weather", "rule": "rain", "text": "hafta sonu Sivas'ta yağmur yağacak mı", "norm": "hafta sonu sivasta yağmur yağacak mı", "intent": "rain_check", "slots": {"day": "weekend", "city": "Sivas"}, "id": "s028", "split": "test"}
+{"grammar": "weather", "rule": "rain", "text": "yarın Trabzon'da yağmur yağacak mı", "norm": "yarın trabzonda yağmur yağacak mı", "intent": "rain_check", "slots": {"day": "tomorrow", "city": "Trabzon"}, "id": "s029", "split": "dev"}
+{"grammar": "call", "rule": "call", "text": "Mehmet'i ara", "norm": "mehmeti ara", "intent": "call", "slots": {"contact": "Mehmet"}, "id": "s030", "split": "dev"}
+{"grammar": "call", "rule": "call", "text": "Murat'ı arar mısın", "norm": "muratı arar mısın", "intent": "call", "slots": {"contact": "Murat"}, "id": "s031", "split": "test"}
+{"grammar": "call", "rule": "call", "text": "babamı arar mısın", "norm": "babamı arar mısın", "intent": "call", "slots": {"contact": "babam"}, "id": "s032", "split": "dev"}
+{"grammar": "call", "rule": "call", "text": "Ayşe'yi arar mısın", "norm": "ayşeyi arar mısın", "intent": "call", "slots": {"contact": "Ayşe"}, "id": "s033", "split": "test"}
+{"grammar": "call", "rule": "call", "text": "kardeşimi arar mısın", "norm": "kardeşimi arar mısın", "intent": "call", "slots": {"contact": "kardeşim"}, "id": "s034", "split": "dev"}
+{"grammar": "call", "rule": "call", "text": "Selin'i ara", "norm": "selini ara", "intent": "call", "slots": {"contact": "Selin"}, "id": "s035", "split": "test"}
+{"grammar": "call", "rule": "call", "text": "Selin'i arar mısın", "norm": "selini arar mısın", "intent": "call", "slots": {"contact": "Selin"}, "id": "s036", "split": "dev"}
+{"grammar": "call", "rule": "call", "text": "Burak'ı ara", "norm": "burakı ara", "intent": "call", "slots": {"contact": "Burak"}, "id": "s037", "split": "test"}
+{"grammar": "call", "rule": "message", "text": "Burak'a mesaj gönder", "norm": "buraka mesaj gönder", "intent": "message", "slots": {"contact": "Burak"}, "id": "s038", "split": "test"}
+{"grammar": "call", "rule": "message", "text": "Murat'a mesaj gönder", "norm": "murata mesaj gönder", "intent": "message", "slots": {"contact": "Murat"}, "id": "s039", "split": "test"}
+{"grammar": "call", "rule": "message", "text": "Can'a mesaj at", "norm": "cana mesaj at", "intent": "message", "slots": {"contact": "Can"}, "id": "s040", "split": "dev"}
+{"grammar": "call", "rule": "message", "text": "Okan'a mesaj gönder", "norm": "okana mesaj gönder", "intent": "message", "slots": {"contact": "Okan"}, "id": "s041", "split": "test"}
+{"grammar": "call", "rule": "message", "text": "Mehmet'e mesaj gönder", "norm": "mehmete mesaj gönder", "intent": "message", "slots": {"contact": "Mehmet"}, "id": "s042", "split": "dev"}
+{"grammar": "call", "rule": "message", "text": "anneme mesaj at", "norm": "anneme mesaj at", "intent": "message", "slots": {"contact": "annem"}, "id": "s043", "split": "test"}
+{"grammar": "call", "rule": "message", "text": "kardeşime mesaj gönder", "norm": "kardeşime mesaj gönder", "intent": "message", "slots": {"contact": "kardeşim"}, "id": "s044", "split": "dev"}
+{"grammar": "call", "rule": "message", "text": "Can'a mesaj gönder", "norm": "cana mesaj gönder", "intent": "message", "slots": {"contact": "Can"}, "id": "s045", "split": "dev"}
+{"grammar": "music", "rule": "play", "text": "Sertab Erener'den bir şarkı çal", "norm": "sertab erenerden bir şarkı çal", "intent": "play_music", "slots": {"artist": "Sertab Erener"}, "id": "s046", "split": "test"}
+{"grammar": "music", "rule": "play", "text": "Kenan Doğulu çal", "norm": "kenan doğulu çal", "intent": "play_music", "slots": {"artist": "Kenan Doğulu"}, "id": "s047", "split": "dev"}
+{"grammar": "music", "rule": "play", "text": "Ajda Pekkan'dan bir şarkı çal", "norm": "ajda pekkandan bir şarkı çal", "intent": "play_music", "slots": {"artist": "Ajda Pekkan"}, "id": "s048", "split": "dev"}
+{"grammar": "music", "rule": "play", "text": "Sezen Aksu çal", "norm": "sezen aksu çal", "intent": "play_music", "slots": {"artist": "Sezen Aksu"}, "id": "s049", "split": "test"}
+{"grammar": "music", "rule": "play", "text": "Duman çal", "norm": "duman çal", "intent": "play_music", "slots": {"artist": "Duman"}, "id": "s050", "split": "test"}
+{"grammar": "music", "rule": "play", "text": "Kenan Doğulu'dan bir şarkı çal", "norm": "kenan doğuludan bir şarkı çal", "intent": "play_music", "slots": {"artist": "Kenan Doğulu"}, "id": "s051", "split": "dev"}
+{"grammar": "music", "rule": "play", "text": "Ajda Pekkan çal", "norm": "ajda pekkan çal", "intent": "play_music", "slots": {"artist": "Ajda Pekkan"}, "id": "s052", "split": "test"}
+{"grammar": "music", "rule": "play", "text": "Sezen Aksu'dan bir şarkı çal", "norm": "sezen aksudan bir şarkı çal", "intent": "play_music", "slots": {"artist": "Sezen Aksu"}, "id": "s053", "split": "dev"}
+{"grammar": "alarm", "rule": "cancel", "text": "alarmı iptal et", "norm": "alarmı iptal et", "intent": "cancel_alarm", "slots": {}, "id": "s054", "split": "dev"}
+{"grammar": "alarm", "rule": "cancel", "text": "alarmı kapat", "norm": "alarmı kapat", "intent": "cancel_alarm", "slots": {}, "id": "s055", "split": "test"}
+{"grammar": "music", "rule": "control", "text": "müziği durdur", "norm": "müziği durdur", "intent": "pause_music", "slots": {}, "id": "s056", "split": "dev"}
+{"grammar": "music", "rule": "control", "text": "sesi aç", "norm": "sesi aç", "intent": "volume_up", "slots": {}, "id": "s057", "split": "dev"}
+{"grammar": "music", "rule": "control", "text": "sesi kıs", "norm": "sesi kıs", "intent": "volume_down", "slots": {}, "id": "s058", "split": "dev"}

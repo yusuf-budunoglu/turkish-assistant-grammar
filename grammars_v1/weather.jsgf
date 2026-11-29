@@ -1,0 +1,16 @@
+#JSGF V1.0 UTF-8 tr;
+
+// Weather questions. The city is locative ("İzmir'de") as a sentence
+// adverbial, or bare before the postposition "için".
+grammar weather;
+import <lexicon.*>;
+
+<wday> = bugün {day=today} | yarın {day=tomorrow} | hafta sonu {day=weekend};
+
+public <weather> =
+    [<wday>] <city_loc> hava nasıl {intent=weather}
+  | [<wday>] <city_loc> hava nasıl olacak {intent=weather}
+  | <city> için [<wday>] hava durumu {intent=weather};
+
+public <rain> =
+    [<wday>] <city_loc> yağmur yağacak mı {intent=rain_check};

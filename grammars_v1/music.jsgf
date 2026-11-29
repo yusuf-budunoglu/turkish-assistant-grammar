@@ -1,0 +1,15 @@
+#JSGF V1.0 UTF-8 tr;
+
+// Music: "Tarkan'dan bir şarkı çal" uses the ablative for the source;
+// "Tarkan çal" leaves the artist bare. Volume and pause are fixed phrases.
+grammar music;
+import <lexicon.*>;
+
+public <play> =
+    <artist_abl> bir şarkı çal {intent=play_music}
+  | <artist> çal {intent=play_music};
+
+public <control> =
+    müziği durdur {intent=pause_music}
+  | sesi aç {intent=volume_up}
+  | sesi kıs {intent=volume_down};

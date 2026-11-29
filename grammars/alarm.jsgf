@@ -1,0 +1,53 @@
+#JSGF V1.0 UTF-8 tr;
+
+// Setting an alarm (v2).
+// - The hour carries its own case: dative with "kur/ayarla" ("saat yediye"),
+//   nominative + postposition "için" ("saat yedi için"), locative with
+//   "uyandır/kaldır" and with "çalacak bir alarm" ("saat yedide").
+// - A part of the day only combines with hours that make sense for it
+//   (sabah 5-11, öğlen 12-2, akşam 5-11), so "akşam saat ikiye" is rejected.
+// - Request forms come from the lexicon: "kur", "kurar mısın", "kurabilir misin".
+grammar alarm;
+import <lexicon.*>;
+
+<please> = lütfen;
+<day> = bugün {day=today} | yarın {day=tomorrow};
+<morning> = (sabah | sabahleyin) {part=morning};
+<noon> = öğlen {part=noon};
+<evening> = (akşam | akşamleyin) {part=evening};
+
+// target time with the dative or with "için"
+<t_dat> =
+    <morning> [saat] <hour_dat_m>
+  | <noon> [saat] <hour_dat_n>
+  | <evening> [saat] <hour_dat_e>
+  | [saat] <hour_dat>
+  | saat <hour_dat_m> <morning> için
+  | saat <hour_dat_n> <noon> için
+  | saat <hour_dat_e> <evening> için;
+
+<t_for> =
+    <morning> [saat] <hour_nom_m> için
+  | <noon> [saat] <hour_nom_n> için
+  | <evening> [saat] <hour_nom_e> için
+  | saat <hour_nom> için;
+
+// point in time with the locative
+<t_loc> =
+    <morning> [saat] <hour_loc_m>
+  | <noon> [saat] <hour_loc_n>
+  | <evening> [saat] <hour_loc_e>
+  | [saat] <hour_loc>;
+
+public <alarm> = (
+    [<please>] [<day>] (<t_dat> | <t_for>) [bir] alarm <v_set> [<please>]
+  | [<please>] alarmı [<day>] (<t_dat> | <t_for>) <v_set> [<please>]
+  | [<please>] [<day>] <t_loc> çalacak bir alarm <v_set> [<please>]
+  | [<please>] beni [<day>] <t_loc> <v_wake> [<please>]
+  | [<please>] [<day>] <t_loc> beni <v_wake> [<please>]
+  | [<day>] <t_loc> <v_wake> beni
+) {intent=set_alarm};
+
+public <cancel> = (
+    [<please>] (alarmı | alarmımı | kurulu alarmı) <v_cancel> [<please>]
+) {intent=cancel_alarm};

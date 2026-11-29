@@ -1,0 +1,33 @@
+#JSGF V1.0 UTF-8 tr;
+
+// Weather questions (v2).
+// - The place is a locative adverbial ("İzmir'de"), a bare noun before
+//   "için", or a genitive possessor of "hava durumu" ("İzmir'in hava durumunu").
+// - The day may come before or after the place, or after the predicate,
+//   since Turkish word order is free for adverbials.
+// - "-ki" makes adjectives from day words: "yarınki", "bugünkü".
+grammar weather;
+import <lexicon.*>;
+
+<wday> = bugün {day=today} | yarın {day=tomorrow} | hafta sonu {day=weekend};
+<place> = <city_loc> | <city> için;
+<how> = hava [durumu] nasıl [olacak] | hava nasıl görünüyor;
+<rainq> = yağmur (yağacak mı | yağar mı | var mı | bekleniyor mu | ihtimali var mı);
+
+public <weather> = (
+    [<wday>] <place> <how> [acaba]
+  | <place> <wday> <how> [acaba]
+  | <wday> için <place> <how>
+  | <how> [<wday>] <city_loc>
+  | <place> hava <wday> nasıl [olacak] [acaba]
+  | <city> için [<wday>] hava durumu
+  | <city_gen> [<day_ki>] hava durumunu <v_tell>
+  | [<wday>] <city> hava durumunu <v_tell>
+  | <city> için [<day_ki>] (hava durumunu | hava tahminini) <v_tell>
+) {intent=weather};
+
+public <rain> = (
+    [<wday>] <place> <rainq> [söyler misin]
+  | <place> <wday> <rainq>
+  | yağmur yağacak mı [<wday>] <city_loc>
+) {intent=rain_check};

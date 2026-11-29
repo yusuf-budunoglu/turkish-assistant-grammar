@@ -1,0 +1,13 @@
+#JSGF V1.0 UTF-8 tr;
+
+// Calls take a definite object in the accusative ("Ayşe'yi ara"),
+// messages take a dative recipient ("Ayşe'ye mesaj at").
+grammar call;
+import <lexicon.*>;
+
+public <call> =
+    <contact_acc> ara {intent=call}
+  | <contact_acc> arar mısın {intent=call};
+
+public <message> =
+    <contact_dat> mesaj (at | gönder) {intent=message};

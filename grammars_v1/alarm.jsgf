@@ -1,0 +1,18 @@
+#JSGF V1.0 UTF-8 tr;
+
+// Setting an alarm. The hour carries its own case: dative with "kur"
+// ("saat yediye alarm kur"), locative with "uyandır" ("saat yedide uyandır").
+grammar alarm;
+import <lexicon.*>;
+
+<day> = bugün {day=today} | yarın {day=tomorrow};
+<part> = sabah {part=morning} | öğlen {part=noon} | akşam {part=evening};
+<when> = [<day>] [<part>];
+
+public <alarm> =
+    <when> saat <hour_dat> alarm kur {intent=set_alarm}
+  | alarmı <when> saat <hour_dat> kur {intent=set_alarm}
+  | beni <when> saat <hour_loc> uyandır {intent=set_alarm};
+
+public <cancel> =
+    alarmı (iptal et | kapat) {intent=cancel_alarm};

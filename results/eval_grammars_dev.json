@@ -1,0 +1,3548 @@
+{
+ "summary": {
+  "total": 186,
+  "scored": 180,
+  "categories": {
+   "covered": 166,
+   "new_words": 6,
+   "new_structure": 8,
+   "implausible_seed": 6
+  },
+  "coverage": 0.922,
+  "coverage_by_intent": {
+   "call": 1.0,
+   "cancel_alarm": 1.0,
+   "message": 0.958,
+   "pause_music": 1.0,
+   "play_music": 0.958,
+   "rain_check": 1.0,
+   "set_alarm": 0.833,
+   "volume_down": 1.0,
+   "volume_up": 1.0,
+   "weather": 0.8
+  },
+  "grammar": "grammars",
+  "split": "dev",
+  "top_unknown_words": [
+   [
+    "lazım",
+    2
+   ],
+   [
+    "alarmını",
+    1
+   ],
+   [
+    "uyanmam",
+    1
+   ],
+   [
+    "ne",
+    1
+   ],
+   [
+    "durumda",
+    1
+   ],
+   [
+    "nedir",
+    1
+   ],
+   [
+    "alabilir",
+    1
+   ],
+   [
+    "miyim",
+    1
+   ],
+   [
+    "şey",
+    1
+   ],
+   [
+    "yazmam",
+    1
+   ]
+  ]
+ },
+ "results": [
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s000",
+   "split": "dev",
+   "seed_text": "alarmı sabah saat on buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "morning",
+    "hour": "10:30"
+   },
+   "text": "Sabah saat on buçuğa alarm ayarla.",
+   "norm": "sabah saat on buçuğa alarm ayarla",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "morning",
+     "hour": "10:30"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s000",
+   "split": "dev",
+   "seed_text": "alarmı sabah saat on buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "morning",
+    "hour": "10:30"
+   },
+   "text": "Sabah on buçuğa bir alarm kurar mısın?",
+   "norm": "sabah on buçuğa bir alarm kurar mısın",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "morning",
+     "hour": "10:30"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s000",
+   "split": "dev",
+   "seed_text": "alarmı sabah saat on buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "morning",
+    "hour": "10:30"
+   },
+   "text": "Alarmı sabahleyin saat on buçuk için ayarla.",
+   "norm": "alarmı sabahleyin saat on buçuk için ayarla",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "morning",
+     "hour": "10:30"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s000",
+   "split": "dev",
+   "seed_text": "alarmı sabah saat on buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "morning",
+    "hour": "10:30"
+   },
+   "text": "Sabah saat on buçukta çalacak bir alarm kur.",
+   "norm": "sabah saat on buçukta çalacak bir alarm kur",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "morning",
+     "hour": "10:30"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s000",
+   "split": "dev",
+   "seed_text": "alarmı sabah saat on buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "morning",
+    "hour": "10:30"
+   },
+   "text": "Saat on buçuğa sabah için alarm ayarlayabilir misin?",
+   "norm": "saat on buçuğa sabah için alarm ayarlayabilir misin",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "hour": "10:30",
+     "part": "morning"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s000",
+   "split": "dev",
+   "seed_text": "alarmı sabah saat on buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "morning",
+    "hour": "10:30"
+   },
+   "text": "Sabah on buçuk alarmını kur lütfen.",
+   "norm": "sabah on buçuk alarmını kur lütfen",
+   "category": "new_words",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s003",
+   "split": "dev",
+   "seed_text": "beni akşam saat onda uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "10"
+   },
+   "text": "Akşam saat onda beni uyandırır mısın?",
+   "norm": "akşam saat onda beni uyandırır mısın",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "evening",
+     "hour": "10"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s003",
+   "split": "dev",
+   "seed_text": "beni akşam saat onda uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "10"
+   },
+   "text": "Akşam saat on için beni uyandır.",
+   "norm": "akşam saat on için beni uyandır",
+   "category": "new_structure",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s003",
+   "split": "dev",
+   "seed_text": "beni akşam saat onda uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "10"
+   },
+   "text": "Beni akşam onda kaldır lütfen.",
+   "norm": "beni akşam onda kaldır lütfen",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "evening",
+     "hour": "10"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s003",
+   "split": "dev",
+   "seed_text": "beni akşam saat onda uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "10"
+   },
+   "text": "Akşamleyin saat onda beni uyandırabilir misin?",
+   "norm": "akşamleyin saat onda beni uyandırabilir misin",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "evening",
+     "hour": "10"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s003",
+   "split": "dev",
+   "seed_text": "beni akşam saat onda uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "10"
+   },
+   "text": "Akşam saat onda uyanmam lazım beni uyandır.",
+   "norm": "akşam saat onda uyanmam lazım beni uyandır",
+   "category": "new_words",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s003",
+   "split": "dev",
+   "seed_text": "beni akşam saat onda uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "10"
+   },
+   "text": "Saat onda akşam beni uyandır.",
+   "norm": "saat onda akşam beni uyandır",
+   "category": "new_structure",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s005",
+   "split": "dev",
+   "seed_text": "akşam saat ikiye alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "2"
+   },
+   "text": "Akşam saat iki için alarm ayarla.",
+   "norm": "akşam saat iki için alarm ayarla",
+   "category": "implausible_seed",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s005",
+   "split": "dev",
+   "seed_text": "akşam saat ikiye alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "2"
+   },
+   "text": "Akşam ikiye bir alarm kurar mısın?",
+   "norm": "akşam ikiye bir alarm kurar mısın",
+   "category": "implausible_seed",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s005",
+   "split": "dev",
+   "seed_text": "akşam saat ikiye alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "2"
+   },
+   "text": "Alarmı akşam saat ikiye kur lütfen.",
+   "norm": "alarmı akşam saat ikiye kur lütfen",
+   "category": "implausible_seed",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s005",
+   "split": "dev",
+   "seed_text": "akşam saat ikiye alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "2"
+   },
+   "text": "Akşamleyin saat ikiye alarm ayarlar mısın?",
+   "norm": "akşamleyin saat ikiye alarm ayarlar mısın",
+   "category": "implausible_seed",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s005",
+   "split": "dev",
+   "seed_text": "akşam saat ikiye alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "2"
+   },
+   "text": "Akşam saat ikide çalacak bir alarm kur.",
+   "norm": "akşam saat ikide çalacak bir alarm kur",
+   "category": "implausible_seed",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s005",
+   "split": "dev",
+   "seed_text": "akşam saat ikiye alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "2"
+   },
+   "text": "Saat ikiye akşam için alarm kurabilir misin?",
+   "norm": "saat ikiye akşam için alarm kurabilir misin",
+   "category": "implausible_seed",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s008",
+   "split": "dev",
+   "seed_text": "bugün saat bire alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "today",
+    "hour": "1"
+   },
+   "text": "Bugün saat bir için alarm ayarla.",
+   "norm": "bugün saat bir için alarm ayarla",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "today",
+     "hour": "1"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s008",
+   "split": "dev",
+   "seed_text": "bugün saat bire alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "today",
+    "hour": "1"
+   },
+   "text": "Bugün bire bir alarm kurar mısın?",
+   "norm": "bugün bire bir alarm kurar mısın",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "today",
+     "hour": "1"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s008",
+   "split": "dev",
+   "seed_text": "bugün saat bire alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "today",
+    "hour": "1"
+   },
+   "text": "Alarmı bugün saat bire kur lütfen.",
+   "norm": "alarmı bugün saat bire kur lütfen",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "today",
+     "hour": "1"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s008",
+   "split": "dev",
+   "seed_text": "bugün saat bire alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "today",
+    "hour": "1"
+   },
+   "text": "Saat bire bugün için bir alarm kur.",
+   "norm": "saat bire bugün için bir alarm kur",
+   "category": "new_structure",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s008",
+   "split": "dev",
+   "seed_text": "bugün saat bire alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "today",
+    "hour": "1"
+   },
+   "text": "Bugün saat birde çalacak bir alarm ayarlayabilir misin?",
+   "norm": "bugün saat birde çalacak bir alarm ayarlayabilir misin",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "today",
+     "hour": "1"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s008",
+   "split": "dev",
+   "seed_text": "bugün saat bire alarm kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "today",
+    "hour": "1"
+   },
+   "text": "Bugün saat bir için alarm kur.",
+   "norm": "bugün saat bir için alarm kur",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "today",
+     "hour": "1"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s009",
+   "split": "dev",
+   "seed_text": "alarmı akşam saat sekize kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "8"
+   },
+   "text": "Akşam saat sekize alarm ayarla.",
+   "norm": "akşam saat sekize alarm ayarla",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "evening",
+     "hour": "8"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s009",
+   "split": "dev",
+   "seed_text": "alarmı akşam saat sekize kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "8"
+   },
+   "text": "Akşam saat sekiz için bir alarm kurar mısın?",
+   "norm": "akşam saat sekiz için bir alarm kurar mısın",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "evening",
+     "hour": "8"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s009",
+   "split": "dev",
+   "seed_text": "alarmı akşam saat sekize kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "8"
+   },
+   "text": "Akşam sekize bir alarm kur lütfen.",
+   "norm": "akşam sekize bir alarm kur lütfen",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "evening",
+     "hour": "8"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s009",
+   "split": "dev",
+   "seed_text": "alarmı akşam saat sekize kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "8"
+   },
+   "text": "Alarmı akşamleyin saat sekize ayarla.",
+   "norm": "alarmı akşamleyin saat sekize ayarla",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "evening",
+     "hour": "8"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s009",
+   "split": "dev",
+   "seed_text": "alarmı akşam saat sekize kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "8"
+   },
+   "text": "Akşam saat sekizde çalacak bir alarm kurabilir misin?",
+   "norm": "akşam saat sekizde çalacak bir alarm kurabilir misin",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "part": "evening",
+     "hour": "8"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s009",
+   "split": "dev",
+   "seed_text": "alarmı akşam saat sekize kur",
+   "intent": "set_alarm",
+   "slots": {
+    "part": "evening",
+    "hour": "8"
+   },
+   "text": "Saat sekize akşam için alarm kur.",
+   "norm": "saat sekize akşam için alarm kur",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "hour": "8",
+     "part": "evening"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s010",
+   "split": "dev",
+   "seed_text": "beni saat on birde uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "hour": "11"
+   },
+   "text": "Saat on birde beni uyandırır mısın",
+   "norm": "saat on birde beni uyandırır mısın",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "hour": "11"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s010",
+   "split": "dev",
+   "seed_text": "beni saat on birde uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "hour": "11"
+   },
+   "text": "On birde beni kaldır",
+   "norm": "on birde beni kaldır",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "hour": "11"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s010",
+   "split": "dev",
+   "seed_text": "beni saat on birde uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "hour": "11"
+   },
+   "text": "Saat on birde uyandır beni",
+   "norm": "saat on birde uyandır beni",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "hour": "11"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s010",
+   "split": "dev",
+   "seed_text": "beni saat on birde uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "hour": "11"
+   },
+   "text": "Beni saat on birde kaldırır mısın",
+   "norm": "beni saat on birde kaldırır mısın",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "hour": "11"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s010",
+   "split": "dev",
+   "seed_text": "beni saat on birde uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "hour": "11"
+   },
+   "text": "Lütfen beni saat on birde uyandır",
+   "norm": "lütfen beni saat on birde uyandır",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "hour": "11"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s010",
+   "split": "dev",
+   "seed_text": "beni saat on birde uyandır",
+   "intent": "set_alarm",
+   "slots": {
+    "hour": "11"
+   },
+   "text": "Saat on birde beni kaldır",
+   "norm": "saat on birde beni kaldır",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "hour": "11"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s012",
+   "split": "dev",
+   "seed_text": "alarmı yarın sabah saat sekiz buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "tomorrow",
+    "part": "morning",
+    "hour": "8:30"
+   },
+   "text": "Yarın sabah saat sekiz buçuğa bir alarm kurar mısın",
+   "norm": "yarın sabah saat sekiz buçuğa bir alarm kurar mısın",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "tomorrow",
+     "part": "morning",
+     "hour": "8:30"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s012",
+   "split": "dev",
+   "seed_text": "alarmı yarın sabah saat sekiz buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "tomorrow",
+    "part": "morning",
+    "hour": "8:30"
+   },
+   "text": "Yarın sabah sekiz buçuk için alarm ayarla",
+   "norm": "yarın sabah sekiz buçuk için alarm ayarla",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "tomorrow",
+     "part": "morning",
+     "hour": "8:30"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s012",
+   "split": "dev",
+   "seed_text": "alarmı yarın sabah saat sekiz buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "tomorrow",
+    "part": "morning",
+    "hour": "8:30"
+   },
+   "text": "Alarmı yarın sabah sekiz buçuğa kurabilir misin",
+   "norm": "alarmı yarın sabah sekiz buçuğa kurabilir misin",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "tomorrow",
+     "part": "morning",
+     "hour": "8:30"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s012",
+   "split": "dev",
+   "seed_text": "alarmı yarın sabah saat sekiz buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "tomorrow",
+    "part": "morning",
+    "hour": "8:30"
+   },
+   "text": "Saat sekiz buçuğa yarın sabah için alarm kur",
+   "norm": "saat sekiz buçuğa yarın sabah için alarm kur",
+   "category": "new_structure",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s012",
+   "split": "dev",
+   "seed_text": "alarmı yarın sabah saat sekiz buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "tomorrow",
+    "part": "morning",
+    "hour": "8:30"
+   },
+   "text": "Lütfen yarın sabah saat sekiz buçuğa alarm ayarla",
+   "norm": "lütfen yarın sabah saat sekiz buçuğa alarm ayarla",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "tomorrow",
+     "part": "morning",
+     "hour": "8:30"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s012",
+   "split": "dev",
+   "seed_text": "alarmı yarın sabah saat sekiz buçuğa kur",
+   "intent": "set_alarm",
+   "slots": {
+    "day": "tomorrow",
+    "part": "morning",
+    "hour": "8:30"
+   },
+   "text": "Yarın sabah saat sekiz buçukta çalacak bir alarm kur",
+   "norm": "yarın sabah saat sekiz buçukta çalacak bir alarm kur",
+   "category": "covered",
+   "parsed": [
+    "set_alarm",
+    {
+     "day": "tomorrow",
+     "part": "morning",
+     "hour": "8:30"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s016",
+   "split": "dev",
+   "seed_text": "yarın Varşova'da hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Varşova"
+   },
+   "text": "Varşova'da yarın hava nasıl olacak",
+   "norm": "varşovada yarın hava nasıl olacak",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Varşova",
+     "day": "tomorrow"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s016",
+   "split": "dev",
+   "seed_text": "yarın Varşova'da hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Varşova"
+   },
+   "text": "Yarın Varşova'da hava durumu nasıl olacak",
+   "norm": "yarın varşovada hava durumu nasıl olacak",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "tomorrow",
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s016",
+   "split": "dev",
+   "seed_text": "yarın Varşova'da hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Varşova"
+   },
+   "text": "Varşova'nın yarınki hava durumunu söyler misin",
+   "norm": "varşovanın yarınki hava durumunu söyler misin",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Varşova",
+     "day": "tomorrow"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s016",
+   "split": "dev",
+   "seed_text": "yarın Varşova'da hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Varşova"
+   },
+   "text": "Yarın Varşova'da hava nasıl görünüyor",
+   "norm": "yarın varşovada hava nasıl görünüyor",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "tomorrow",
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s016",
+   "split": "dev",
+   "seed_text": "yarın Varşova'da hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Varşova"
+   },
+   "text": "Varşova'da hava yarın nasıl olacak acaba",
+   "norm": "varşovada hava yarın nasıl olacak acaba",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Varşova",
+     "day": "tomorrow"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s016",
+   "split": "dev",
+   "seed_text": "yarın Varşova'da hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Varşova"
+   },
+   "text": "Yarın için Varşova'da hava durumu nasıl",
+   "norm": "yarın için varşovada hava durumu nasıl",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "tomorrow",
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s020",
+   "split": "dev",
+   "seed_text": "bugün Muş'ta hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "day": "today",
+    "city": "Muş"
+   },
+   "text": "Muş'ta bugün hava nasıl?",
+   "norm": "muşta bugün hava nasıl",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Muş",
+     "day": "today"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s020",
+   "split": "dev",
+   "seed_text": "bugün Muş'ta hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "day": "today",
+    "city": "Muş"
+   },
+   "text": "Bugün Muş'ta hava durumu nasıl?",
+   "norm": "bugün muşta hava durumu nasıl",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "today",
+     "city": "Muş"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s020",
+   "split": "dev",
+   "seed_text": "bugün Muş'ta hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "day": "today",
+    "city": "Muş"
+   },
+   "text": "Bugün Muş hava durumunu söyler misin?",
+   "norm": "bugün muş hava durumunu söyler misin",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "today",
+     "city": "Muş"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s020",
+   "split": "dev",
+   "seed_text": "bugün Muş'ta hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "day": "today",
+    "city": "Muş"
+   },
+   "text": "Hava nasıl bugün Muş'ta?",
+   "norm": "hava nasıl bugün muşta",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "today",
+     "city": "Muş"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s020",
+   "split": "dev",
+   "seed_text": "bugün Muş'ta hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "day": "today",
+    "city": "Muş"
+   },
+   "text": "Muş'un bugünkü hava durumunu gösterir misin?",
+   "norm": "muşun bugünkü hava durumunu gösterir misin",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Muş",
+     "day": "today"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s020",
+   "split": "dev",
+   "seed_text": "bugün Muş'ta hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "day": "today",
+    "city": "Muş"
+   },
+   "text": "Bugün Muş'ta hava nasıl görünüyor?",
+   "norm": "bugün muşta hava nasıl görünüyor",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "today",
+     "city": "Muş"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s021",
+   "split": "dev",
+   "seed_text": "Bursa için bugün hava durumu",
+   "intent": "weather",
+   "slots": {
+    "city": "Bursa",
+    "day": "today"
+   },
+   "text": "Bursa'da bugün hava durumu nasıl?",
+   "norm": "bursada bugün hava durumu nasıl",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Bursa",
+     "day": "today"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s021",
+   "split": "dev",
+   "seed_text": "Bursa için bugün hava durumu",
+   "intent": "weather",
+   "slots": {
+    "city": "Bursa",
+    "day": "today"
+   },
+   "text": "Bugün Bursa için hava nasıl?",
+   "norm": "bugün bursa için hava nasıl",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "today",
+     "city": "Bursa"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s021",
+   "split": "dev",
+   "seed_text": "Bursa için bugün hava durumu",
+   "intent": "weather",
+   "slots": {
+    "city": "Bursa",
+    "day": "today"
+   },
+   "text": "Bursa'nın bugünkü hava durumunu söyler misin?",
+   "norm": "bursanın bugünkü hava durumunu söyler misin",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Bursa",
+     "day": "today"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s021",
+   "split": "dev",
+   "seed_text": "Bursa için bugün hava durumu",
+   "intent": "weather",
+   "slots": {
+    "city": "Bursa",
+    "day": "today"
+   },
+   "text": "Bugün Bursa'da hava durumu ne durumda?",
+   "norm": "bugün bursada hava durumu ne durumda",
+   "category": "new_words",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s021",
+   "split": "dev",
+   "seed_text": "Bursa için bugün hava durumu",
+   "intent": "weather",
+   "slots": {
+    "city": "Bursa",
+    "day": "today"
+   },
+   "text": "Bursa için bugünkü hava tahminini verir misin?",
+   "norm": "bursa için bugünkü hava tahminini verir misin",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Bursa",
+     "day": "today"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s021",
+   "split": "dev",
+   "seed_text": "Bursa için bugün hava durumu",
+   "intent": "weather",
+   "slots": {
+    "city": "Bursa",
+    "day": "today"
+   },
+   "text": "Hava durumu bugün Bursa için nasıl?",
+   "norm": "hava durumu bugün bursa için nasıl",
+   "category": "new_structure",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s022",
+   "split": "dev",
+   "seed_text": "yarın Rize'de hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Rize"
+   },
+   "text": "Rize'de yarın hava nasıl olacak?",
+   "norm": "rizede yarın hava nasıl olacak",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Rize",
+     "day": "tomorrow"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s022",
+   "split": "dev",
+   "seed_text": "yarın Rize'de hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Rize"
+   },
+   "text": "Yarın Rize'de hava durumu nasıl?",
+   "norm": "yarın rizede hava durumu nasıl",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "tomorrow",
+     "city": "Rize"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s022",
+   "split": "dev",
+   "seed_text": "yarın Rize'de hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Rize"
+   },
+   "text": "Yarın hava nasıl olacak Rize'de?",
+   "norm": "yarın hava nasıl olacak rizede",
+   "category": "new_structure",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s022",
+   "split": "dev",
+   "seed_text": "yarın Rize'de hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Rize"
+   },
+   "text": "Rize'nin yarınki hava durumunu söyler misin?",
+   "norm": "rizenin yarınki hava durumunu söyler misin",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Rize",
+     "day": "tomorrow"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s022",
+   "split": "dev",
+   "seed_text": "yarın Rize'de hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Rize"
+   },
+   "text": "Yarın Rize'de hava nasıl görünüyor?",
+   "norm": "yarın rizede hava nasıl görünüyor",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "day": "tomorrow",
+     "city": "Rize"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s022",
+   "split": "dev",
+   "seed_text": "yarın Rize'de hava nasıl olacak",
+   "intent": "weather",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Rize"
+   },
+   "text": "Rize için yarınki hava durumu tahminini verir misin?",
+   "norm": "rize için yarınki hava durumu tahminini verir misin",
+   "category": "new_structure",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s023",
+   "split": "dev",
+   "seed_text": "Varşova'da hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova'da hava durumu nasıl?",
+   "norm": "varşovada hava durumu nasıl",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s023",
+   "split": "dev",
+   "seed_text": "Varşova'da hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova için hava durumu nedir?",
+   "norm": "varşova için hava durumu nedir",
+   "category": "new_words",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s023",
+   "split": "dev",
+   "seed_text": "Varşova'da hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova'nın hava durumunu söyler misin?",
+   "norm": "varşovanın hava durumunu söyler misin",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s023",
+   "split": "dev",
+   "seed_text": "Varşova'da hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Hava nasıl Varşova'da?",
+   "norm": "hava nasıl varşovada",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s023",
+   "split": "dev",
+   "seed_text": "Varşova'da hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova'da hava nasıl görünüyor?",
+   "norm": "varşovada hava nasıl görünüyor",
+   "category": "covered",
+   "parsed": [
+    "weather",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s023",
+   "split": "dev",
+   "seed_text": "Varşova'da hava nasıl",
+   "intent": "weather",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova için hava tahminini alabilir miyim?",
+   "norm": "varşova için hava tahminini alabilir miyim",
+   "category": "new_words",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s024",
+   "split": "dev",
+   "seed_text": "Varşova'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova'da yağmur var mı?",
+   "norm": "varşovada yağmur var mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s024",
+   "split": "dev",
+   "seed_text": "Varşova'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova için yağmur bekleniyor mu?",
+   "norm": "varşova için yağmur bekleniyor mu",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s024",
+   "split": "dev",
+   "seed_text": "Varşova'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova'da yağmur yağar mı?",
+   "norm": "varşovada yağmur yağar mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s024",
+   "split": "dev",
+   "seed_text": "Varşova'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Yağmur yağacak mı Varşova'da?",
+   "norm": "yağmur yağacak mı varşovada",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s024",
+   "split": "dev",
+   "seed_text": "Varşova'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova'da yağmur ihtimali var mı?",
+   "norm": "varşovada yağmur ihtimali var mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s024",
+   "split": "dev",
+   "seed_text": "Varşova'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "city": "Varşova"
+   },
+   "text": "Varşova'da yağmur yağacak mı söyler misin?",
+   "norm": "varşovada yağmur yağacak mı söyler misin",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Varşova"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s027",
+   "split": "dev",
+   "seed_text": "yarın Eskişehir'de yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Eskişehir"
+   },
+   "text": "Yarın Eskişehir'de yağmur var mı?",
+   "norm": "yarın eskişehirde yağmur var mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "day": "tomorrow",
+     "city": "Eskişehir"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s027",
+   "split": "dev",
+   "seed_text": "yarın Eskişehir'de yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Eskişehir"
+   },
+   "text": "Eskişehir'de yarın yağmur yağacak mı?",
+   "norm": "eskişehirde yarın yağmur yağacak mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Eskişehir",
+     "day": "tomorrow"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s027",
+   "split": "dev",
+   "seed_text": "yarın Eskişehir'de yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Eskişehir"
+   },
+   "text": "Yarın Eskişehir için yağmur bekleniyor mu?",
+   "norm": "yarın eskişehir için yağmur bekleniyor mu",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "day": "tomorrow",
+     "city": "Eskişehir"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s027",
+   "split": "dev",
+   "seed_text": "yarın Eskişehir'de yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Eskişehir"
+   },
+   "text": "Eskişehir'de yarın yağmur yağar mı?",
+   "norm": "eskişehirde yarın yağmur yağar mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Eskişehir",
+     "day": "tomorrow"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s027",
+   "split": "dev",
+   "seed_text": "yarın Eskişehir'de yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Eskişehir"
+   },
+   "text": "Yağmur yağacak mı yarın Eskişehir'de?",
+   "norm": "yağmur yağacak mı yarın eskişehirde",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "day": "tomorrow",
+     "city": "Eskişehir"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s027",
+   "split": "dev",
+   "seed_text": "yarın Eskişehir'de yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Eskişehir"
+   },
+   "text": "Yarın Eskişehir'de yağmur ihtimali var mı?",
+   "norm": "yarın eskişehirde yağmur ihtimali var mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "day": "tomorrow",
+     "city": "Eskişehir"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s029",
+   "split": "dev",
+   "seed_text": "yarın Trabzon'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Trabzon"
+   },
+   "text": "Yarın Trabzon'da yağmur var mı?",
+   "norm": "yarın trabzonda yağmur var mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "day": "tomorrow",
+     "city": "Trabzon"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s029",
+   "split": "dev",
+   "seed_text": "yarın Trabzon'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Trabzon"
+   },
+   "text": "Trabzon'da yarın yağmur yağacak mı?",
+   "norm": "trabzonda yarın yağmur yağacak mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Trabzon",
+     "day": "tomorrow"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s029",
+   "split": "dev",
+   "seed_text": "yarın Trabzon'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Trabzon"
+   },
+   "text": "Yarın Trabzon için yağmur bekleniyor mu?",
+   "norm": "yarın trabzon için yağmur bekleniyor mu",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "day": "tomorrow",
+     "city": "Trabzon"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s029",
+   "split": "dev",
+   "seed_text": "yarın Trabzon'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Trabzon"
+   },
+   "text": "Trabzon'da yarın yağmur yağar mı?",
+   "norm": "trabzonda yarın yağmur yağar mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "city": "Trabzon",
+     "day": "tomorrow"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s029",
+   "split": "dev",
+   "seed_text": "yarın Trabzon'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Trabzon"
+   },
+   "text": "Yağmur yağacak mı yarın Trabzon'da?",
+   "norm": "yağmur yağacak mı yarın trabzonda",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "day": "tomorrow",
+     "city": "Trabzon"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s029",
+   "split": "dev",
+   "seed_text": "yarın Trabzon'da yağmur yağacak mı",
+   "intent": "rain_check",
+   "slots": {
+    "day": "tomorrow",
+    "city": "Trabzon"
+   },
+   "text": "Yarın Trabzon'da yağmur ihtimali var mı?",
+   "norm": "yarın trabzonda yağmur ihtimali var mı",
+   "category": "covered",
+   "parsed": [
+    "rain_check",
+    {
+     "day": "tomorrow",
+     "city": "Trabzon"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s030",
+   "split": "dev",
+   "seed_text": "Mehmet'i ara",
+   "intent": "call",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'i arar mısın",
+   "norm": "mehmeti arar mısın",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s030",
+   "split": "dev",
+   "seed_text": "Mehmet'i ara",
+   "intent": "call",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'e telefon et",
+   "norm": "mehmete telefon et",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s030",
+   "split": "dev",
+   "seed_text": "Mehmet'i ara",
+   "intent": "call",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'e bir telefon açar mısın",
+   "norm": "mehmete bir telefon açar mısın",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s030",
+   "split": "dev",
+   "seed_text": "Mehmet'i ara",
+   "intent": "call",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'i arayabilir misin",
+   "norm": "mehmeti arayabilir misin",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s030",
+   "split": "dev",
+   "seed_text": "Mehmet'i ara",
+   "intent": "call",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Bana Mehmet'i ara",
+   "norm": "bana mehmeti ara",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s030",
+   "split": "dev",
+   "seed_text": "Mehmet'i ara",
+   "intent": "call",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'e arama yap",
+   "norm": "mehmete arama yap",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s032",
+   "split": "dev",
+   "seed_text": "babamı arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "babam"
+   },
+   "text": "Babamı ara",
+   "norm": "babamı ara",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "babam"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s032",
+   "split": "dev",
+   "seed_text": "babamı arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "babam"
+   },
+   "text": "Babama telefon eder misin",
+   "norm": "babama telefon eder misin",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "babam"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s032",
+   "split": "dev",
+   "seed_text": "babamı arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "babam"
+   },
+   "text": "Babamı arayabilir misin",
+   "norm": "babamı arayabilir misin",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "babam"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s032",
+   "split": "dev",
+   "seed_text": "babamı arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "babam"
+   },
+   "text": "Babama bir telefon aç",
+   "norm": "babama bir telefon aç",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "babam"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s032",
+   "split": "dev",
+   "seed_text": "babamı arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "babam"
+   },
+   "text": "Babama arama yap",
+   "norm": "babama arama yap",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "babam"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s032",
+   "split": "dev",
+   "seed_text": "babamı arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "babam"
+   },
+   "text": "Lütfen babamı ara",
+   "norm": "lütfen babamı ara",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "babam"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s034",
+   "split": "dev",
+   "seed_text": "kardeşimi arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşimi ara",
+   "norm": "kardeşimi ara",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s034",
+   "split": "dev",
+   "seed_text": "kardeşimi arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşime telefon aç",
+   "norm": "kardeşime telefon aç",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s034",
+   "split": "dev",
+   "seed_text": "kardeşimi arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşimi arayabilir misin",
+   "norm": "kardeşimi arayabilir misin",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s034",
+   "split": "dev",
+   "seed_text": "kardeşimi arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşime telefon eder misin",
+   "norm": "kardeşime telefon eder misin",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s034",
+   "split": "dev",
+   "seed_text": "kardeşimi arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşime bir arama yap",
+   "norm": "kardeşime bir arama yap",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s034",
+   "split": "dev",
+   "seed_text": "kardeşimi arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Lütfen kardeşimi ara",
+   "norm": "lütfen kardeşimi ara",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s036",
+   "split": "dev",
+   "seed_text": "Selin'i arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "Selin"
+   },
+   "text": "Selin'i ara",
+   "norm": "selini ara",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Selin"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s036",
+   "split": "dev",
+   "seed_text": "Selin'i arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "Selin"
+   },
+   "text": "Selin'e telefon açar mısın",
+   "norm": "seline telefon açar mısın",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Selin"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s036",
+   "split": "dev",
+   "seed_text": "Selin'i arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "Selin"
+   },
+   "text": "Selin'i hemen ara",
+   "norm": "selini hemen ara",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Selin"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s036",
+   "split": "dev",
+   "seed_text": "Selin'i arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "Selin"
+   },
+   "text": "Selin'e bir telefon aç",
+   "norm": "seline bir telefon aç",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Selin"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s036",
+   "split": "dev",
+   "seed_text": "Selin'i arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "Selin"
+   },
+   "text": "Selin'e telefon eder misin",
+   "norm": "seline telefon eder misin",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Selin"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s036",
+   "split": "dev",
+   "seed_text": "Selin'i arar mısın",
+   "intent": "call",
+   "slots": {
+    "contact": "Selin"
+   },
+   "text": "Selin'e arama yapar mısın",
+   "norm": "seline arama yapar mısın",
+   "category": "covered",
+   "parsed": [
+    "call",
+    {
+     "contact": "Selin"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s040",
+   "split": "dev",
+   "seed_text": "Can'a mesaj at",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a bir mesaj gönderir misin",
+   "norm": "cana bir mesaj gönderir misin",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s040",
+   "split": "dev",
+   "seed_text": "Can'a mesaj at",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a mesaj yazar mısın",
+   "norm": "cana mesaj yazar mısın",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s040",
+   "split": "dev",
+   "seed_text": "Can'a mesaj at",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a hemen mesaj yolla",
+   "norm": "cana hemen mesaj yolla",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s040",
+   "split": "dev",
+   "seed_text": "Can'a mesaj at",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a SMS atar mısın",
+   "norm": "cana sms atar mısın",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s040",
+   "split": "dev",
+   "seed_text": "Can'a mesaj at",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Mesaj gönder Can'a",
+   "norm": "mesaj gönder cana",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s040",
+   "split": "dev",
+   "seed_text": "Can'a mesaj at",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a bir şey yazmam lazım mesaj ilet",
+   "norm": "cana bir şey yazmam lazım mesaj ilet",
+   "category": "new_words",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s042",
+   "split": "dev",
+   "seed_text": "Mehmet'e mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'e mesaj atabilir misin",
+   "norm": "mehmete mesaj atabilir misin",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s042",
+   "split": "dev",
+   "seed_text": "Mehmet'e mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'e bir mesaj yolla",
+   "norm": "mehmete bir mesaj yolla",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s042",
+   "split": "dev",
+   "seed_text": "Mehmet'e mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'e mesaj yaz",
+   "norm": "mehmete mesaj yaz",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s042",
+   "split": "dev",
+   "seed_text": "Mehmet'e mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mesaj gönder Mehmet'e",
+   "norm": "mesaj gönder mehmete",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s042",
+   "split": "dev",
+   "seed_text": "Mehmet'e mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'e hemen bir mesaj ilet",
+   "norm": "mehmete hemen bir mesaj ilet",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s042",
+   "split": "dev",
+   "seed_text": "Mehmet'e mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Mehmet"
+   },
+   "text": "Mehmet'e SMS at",
+   "norm": "mehmete sms at",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Mehmet"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s044",
+   "split": "dev",
+   "seed_text": "kardeşime mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşime mesaj at",
+   "norm": "kardeşime mesaj at",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s044",
+   "split": "dev",
+   "seed_text": "kardeşime mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşime bir mesaj yollar mısın",
+   "norm": "kardeşime bir mesaj yollar mısın",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s044",
+   "split": "dev",
+   "seed_text": "kardeşime mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşime mesaj yazabilir misin",
+   "norm": "kardeşime mesaj yazabilir misin",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s044",
+   "split": "dev",
+   "seed_text": "kardeşime mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Mesaj gönder kardeşime",
+   "norm": "mesaj gönder kardeşime",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s044",
+   "split": "dev",
+   "seed_text": "kardeşime mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşime SMS at",
+   "norm": "kardeşime sms at",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s044",
+   "split": "dev",
+   "seed_text": "kardeşime mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "kardeşim"
+   },
+   "text": "Kardeşime hemen mesaj ilet",
+   "norm": "kardeşime hemen mesaj ilet",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "kardeşim"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s045",
+   "split": "dev",
+   "seed_text": "Can'a mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a mesaj atabilir misin",
+   "norm": "cana mesaj atabilir misin",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s045",
+   "split": "dev",
+   "seed_text": "Can'a mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a bir mesaj yolla",
+   "norm": "cana bir mesaj yolla",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s045",
+   "split": "dev",
+   "seed_text": "Can'a mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Mesaj at Can'a",
+   "norm": "mesaj at cana",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s045",
+   "split": "dev",
+   "seed_text": "Can'a mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a mesaj yaz",
+   "norm": "cana mesaj yaz",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s045",
+   "split": "dev",
+   "seed_text": "Can'a mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a hemen bir mesaj ilet",
+   "norm": "cana hemen bir mesaj ilet",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s045",
+   "split": "dev",
+   "seed_text": "Can'a mesaj gönder",
+   "intent": "message",
+   "slots": {
+    "contact": "Can"
+   },
+   "text": "Can'a SMS gönderebilir misin",
+   "norm": "cana sms gönderebilir misin",
+   "category": "covered",
+   "parsed": [
+    "message",
+    {
+     "contact": "Can"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s047",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Kenan Doğulu'dan bir şarkı aç",
+   "norm": "kenan doğuludan bir şarkı aç",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s047",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Kenan Doğulu çalar mısın",
+   "norm": "kenan doğulu çalar mısın",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s047",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Kenan Doğulu dinlemek istiyorum bir şarkı çal",
+   "norm": "kenan doğulu dinlemek istiyorum bir şarkı çal",
+   "category": "new_structure",
+   "parsed": null
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s047",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Bana Kenan Doğulu'dan bir şeyler çal",
+   "norm": "bana kenan doğuludan bir şeyler çal",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s047",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Kenan Doğulu şarkısı başlat",
+   "norm": "kenan doğulu şarkısı başlat",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s047",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Kenan Doğulu'dan bir parça açar mısın",
+   "norm": "kenan doğuludan bir parça açar mısın",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s048",
+   "split": "dev",
+   "seed_text": "Ajda Pekkan'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Ajda Pekkan"
+   },
+   "text": "Ajda Pekkan çal",
+   "norm": "ajda pekkan çal",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Ajda Pekkan"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s048",
+   "split": "dev",
+   "seed_text": "Ajda Pekkan'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Ajda Pekkan"
+   },
+   "text": "Ajda Pekkan'dan bir parça açar mısın",
+   "norm": "ajda pekkandan bir parça açar mısın",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Ajda Pekkan"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s048",
+   "split": "dev",
+   "seed_text": "Ajda Pekkan'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Ajda Pekkan"
+   },
+   "text": "Bana Ajda Pekkan'dan bir şarkı başlat",
+   "norm": "bana ajda pekkandan bir şarkı başlat",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Ajda Pekkan"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s048",
+   "split": "dev",
+   "seed_text": "Ajda Pekkan'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Ajda Pekkan"
+   },
+   "text": "Ajda Pekkan dinlemek istiyorum",
+   "norm": "ajda pekkan dinlemek istiyorum",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Ajda Pekkan"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s048",
+   "split": "dev",
+   "seed_text": "Ajda Pekkan'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Ajda Pekkan"
+   },
+   "text": "Bir Ajda Pekkan şarkısı çalar mısın",
+   "norm": "bir ajda pekkan şarkısı çalar mısın",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Ajda Pekkan"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s048",
+   "split": "dev",
+   "seed_text": "Ajda Pekkan'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Ajda Pekkan"
+   },
+   "text": "Ajda Pekkan'dan rastgele bir şarkı aç",
+   "norm": "ajda pekkandan rastgele bir şarkı aç",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Ajda Pekkan"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s051",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Kenan Doğulu'dan bir parça açar mısın?",
+   "norm": "kenan doğuludan bir parça açar mısın",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s051",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Kenan Doğulu şarkısı çal lütfen.",
+   "norm": "kenan doğulu şarkısı çal lütfen",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s051",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Bana Kenan Doğulu'dan bir şeyler çal.",
+   "norm": "bana kenan doğuludan bir şeyler çal",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s051",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Kenan Doğulu'nun bir parçasını dinlet.",
+   "norm": "kenan doğulunun bir parçasını dinlet",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s051",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Bir Kenan Doğulu şarkısı açabilir misin?",
+   "norm": "bir kenan doğulu şarkısı açabilir misin",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s051",
+   "split": "dev",
+   "seed_text": "Kenan Doğulu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Kenan Doğulu"
+   },
+   "text": "Kenan Doğulu çal.",
+   "norm": "kenan doğulu çal",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Kenan Doğulu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s053",
+   "split": "dev",
+   "seed_text": "Sezen Aksu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Sezen Aksu"
+   },
+   "text": "Sezen Aksu'dan bir parça aç lütfen.",
+   "norm": "sezen aksudan bir parça aç lütfen",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Sezen Aksu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s053",
+   "split": "dev",
+   "seed_text": "Sezen Aksu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Sezen Aksu"
+   },
+   "text": "Sezen Aksu şarkısı çalar mısın?",
+   "norm": "sezen aksu şarkısı çalar mısın",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Sezen Aksu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s053",
+   "split": "dev",
+   "seed_text": "Sezen Aksu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Sezen Aksu"
+   },
+   "text": "Bana Sezen Aksu'dan bir şarkı dinlet.",
+   "norm": "bana sezen aksudan bir şarkı dinlet",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Sezen Aksu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s053",
+   "split": "dev",
+   "seed_text": "Sezen Aksu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Sezen Aksu"
+   },
+   "text": "Bir Sezen Aksu parçası çalabilir misin?",
+   "norm": "bir sezen aksu parçası çalabilir misin",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Sezen Aksu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s053",
+   "split": "dev",
+   "seed_text": "Sezen Aksu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Sezen Aksu"
+   },
+   "text": "Sezen Aksu'dan bir şeyler aç.",
+   "norm": "sezen aksudan bir şeyler aç",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Sezen Aksu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s053",
+   "split": "dev",
+   "seed_text": "Sezen Aksu'dan bir şarkı çal",
+   "intent": "play_music",
+   "slots": {
+    "artist": "Sezen Aksu"
+   },
+   "text": "Sezen Aksu çal.",
+   "norm": "sezen aksu çal",
+   "category": "covered",
+   "parsed": [
+    "play_music",
+    {
+     "artist": "Sezen Aksu"
+    }
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s054",
+   "split": "dev",
+   "seed_text": "alarmı iptal et",
+   "intent": "cancel_alarm",
+   "slots": {},
+   "text": "Alarmı kaldırır mısın?",
+   "norm": "alarmı kaldırır mısın",
+   "category": "covered",
+   "parsed": [
+    "cancel_alarm",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s054",
+   "split": "dev",
+   "seed_text": "alarmı iptal et",
+   "intent": "cancel_alarm",
+   "slots": {},
+   "text": "Kurulu alarmı iptal et.",
+   "norm": "kurulu alarmı iptal et",
+   "category": "covered",
+   "parsed": [
+    "cancel_alarm",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s054",
+   "split": "dev",
+   "seed_text": "alarmı iptal et",
+   "intent": "cancel_alarm",
+   "slots": {},
+   "text": "Alarmı sil lütfen.",
+   "norm": "alarmı sil lütfen",
+   "category": "covered",
+   "parsed": [
+    "cancel_alarm",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s054",
+   "split": "dev",
+   "seed_text": "alarmı iptal et",
+   "intent": "cancel_alarm",
+   "slots": {},
+   "text": "Alarmımı iptal edebilir misin?",
+   "norm": "alarmımı iptal edebilir misin",
+   "category": "covered",
+   "parsed": [
+    "cancel_alarm",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s054",
+   "split": "dev",
+   "seed_text": "alarmı iptal et",
+   "intent": "cancel_alarm",
+   "slots": {},
+   "text": "Alarmı devreden çıkar.",
+   "norm": "alarmı devreden çıkar",
+   "category": "covered",
+   "parsed": [
+    "cancel_alarm",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s054",
+   "split": "dev",
+   "seed_text": "alarmı iptal et",
+   "intent": "cancel_alarm",
+   "slots": {},
+   "text": "Lütfen alarmı kaldır.",
+   "norm": "lütfen alarmı kaldır",
+   "category": "covered",
+   "parsed": [
+    "cancel_alarm",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s056",
+   "split": "dev",
+   "seed_text": "müziği durdur",
+   "intent": "pause_music",
+   "slots": {},
+   "text": "Müziği duraklatır mısın?",
+   "norm": "müziği duraklatır mısın",
+   "category": "covered",
+   "parsed": [
+    "pause_music",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s056",
+   "split": "dev",
+   "seed_text": "müziği durdur",
+   "intent": "pause_music",
+   "slots": {},
+   "text": "Çalan parçayı durdur.",
+   "norm": "çalan parçayı durdur",
+   "category": "covered",
+   "parsed": [
+    "pause_music",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s056",
+   "split": "dev",
+   "seed_text": "müziği durdur",
+   "intent": "pause_music",
+   "slots": {},
+   "text": "Müziği durdurur musun lütfen?",
+   "norm": "müziği durdurur musun lütfen",
+   "category": "covered",
+   "parsed": [
+    "pause_music",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s056",
+   "split": "dev",
+   "seed_text": "müziği durdur",
+   "intent": "pause_music",
+   "slots": {},
+   "text": "Müziği beklet.",
+   "norm": "müziği beklet",
+   "category": "covered",
+   "parsed": [
+    "pause_music",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s056",
+   "split": "dev",
+   "seed_text": "müziği durdur",
+   "intent": "pause_music",
+   "slots": {},
+   "text": "Şarkıyı durdurabilir misin?",
+   "norm": "şarkıyı durdurabilir misin",
+   "category": "covered",
+   "parsed": [
+    "pause_music",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s056",
+   "split": "dev",
+   "seed_text": "müziği durdur",
+   "intent": "pause_music",
+   "slots": {},
+   "text": "Müziği kapat lütfen.",
+   "norm": "müziği kapat lütfen",
+   "category": "covered",
+   "parsed": [
+    "pause_music",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s057",
+   "split": "dev",
+   "seed_text": "sesi aç",
+   "intent": "volume_up",
+   "slots": {},
+   "text": "Sesi biraz yükseltir misin?",
+   "norm": "sesi biraz yükseltir misin",
+   "category": "covered",
+   "parsed": [
+    "volume_up",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s057",
+   "split": "dev",
+   "seed_text": "sesi aç",
+   "intent": "volume_up",
+   "slots": {},
+   "text": "Ses seviyesini artır.",
+   "norm": "ses seviyesini artır",
+   "category": "covered",
+   "parsed": [
+    "volume_up",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s057",
+   "split": "dev",
+   "seed_text": "sesi aç",
+   "intent": "volume_up",
+   "slots": {},
+   "text": "Sesi biraz daha aç lütfen.",
+   "norm": "sesi biraz daha aç lütfen",
+   "category": "covered",
+   "parsed": [
+    "volume_up",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s057",
+   "split": "dev",
+   "seed_text": "sesi aç",
+   "intent": "volume_up",
+   "slots": {},
+   "text": "Sesi artırabilir misin?",
+   "norm": "sesi artırabilir misin",
+   "category": "covered",
+   "parsed": [
+    "volume_up",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s057",
+   "split": "dev",
+   "seed_text": "sesi aç",
+   "intent": "volume_up",
+   "slots": {},
+   "text": "Biraz daha sesini aç.",
+   "norm": "biraz daha sesini aç",
+   "category": "covered",
+   "parsed": [
+    "volume_up",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s057",
+   "split": "dev",
+   "seed_text": "sesi aç",
+   "intent": "volume_up",
+   "slots": {},
+   "text": "Sesi yükselt lütfen.",
+   "norm": "sesi yükselt lütfen",
+   "category": "covered",
+   "parsed": [
+    "volume_up",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s058",
+   "split": "dev",
+   "seed_text": "sesi kıs",
+   "intent": "volume_down",
+   "slots": {},
+   "text": "Sesi biraz düşürür müsün?",
+   "norm": "sesi biraz düşürür müsün",
+   "category": "covered",
+   "parsed": [
+    "volume_down",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s058",
+   "split": "dev",
+   "seed_text": "sesi kıs",
+   "intent": "volume_down",
+   "slots": {},
+   "text": "Ses seviyesini kıs.",
+   "norm": "ses seviyesini kıs",
+   "category": "covered",
+   "parsed": [
+    "volume_down",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s058",
+   "split": "dev",
+   "seed_text": "sesi kıs",
+   "intent": "volume_down",
+   "slots": {},
+   "text": "Sesi biraz daha kıs lütfen.",
+   "norm": "sesi biraz daha kıs lütfen",
+   "category": "covered",
+   "parsed": [
+    "volume_down",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s058",
+   "split": "dev",
+   "seed_text": "sesi kıs",
+   "intent": "volume_down",
+   "slots": {},
+   "text": "Sesi azaltabilir misin?",
+   "norm": "sesi azaltabilir misin",
+   "category": "covered",
+   "parsed": [
+    "volume_down",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s058",
+   "split": "dev",
+   "seed_text": "sesi kıs",
+   "intent": "volume_down",
+   "slots": {},
+   "text": "Biraz sesini kısar mısın?",
+   "norm": "biraz sesini kısar mısın",
+   "category": "covered",
+   "parsed": [
+    "volume_down",
+    {}
+   ]
+  },
+  {
+   "generator": "gemini-3.8-flash-high",
+   "seed_id": "s058",
+   "split": "dev",
+   "seed_text": "sesi kıs",
+   "intent": "volume_down",
+   "slots": {},
+   "text": "Sesi düşür lütfen.",
+   "norm": "sesi düşür lütfen",
+   "category": "covered",
+   "parsed": [
+    "volume_down",
+    {}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+#JSGF V1.0 UTF-8 tr;
+
+// Music (v2).
+// - Source in the ablative ("Tarkan'dan bir şarkı"), a compound noun with
+//   the 3rd-person compound marker ("bir Tarkan şarkısı"), or a genitive
+//   possessor with an accusative object ("Tarkan'ın bir şarkısını").
+// - Volume objects: "sesi", colloquial "sesini", "ses seviyesini".
+grammar music;
+import <lexicon.*>;
+
+<please> = lütfen;
+<song> = şarkı | parça | şeyler;
+<more> = [biraz] [daha];
+<vol> = sesi | sesini | ses seviyesini;
+
+public <play> = (
+    [<please>] [bana] <artist_abl> [rastgele] [bir] <song> <v_play> [<please>]
+  | [<please>] [bir] <artist> (şarkısı | parçası) <v_play> [<please>]
+  | <artist> <v_play> [<please>]
+  | <artist_gen> bir (şarkısını | parçasını) <v_play>
+  | <artist> dinlemek istiyorum
+) {intent=play_music};
+
+public <pause> = (
+    [<please>] (müziği | şarkıyı | çalan parçayı | çalan şarkıyı) <v_pause> [<please>]
+) {intent=pause_music};
+
+public <volume_up> = ([<please>] <more> <vol> <more> <v_up> [<please>]) {intent=volume_up};
+public <volume_down> = ([<please>] <more> <vol> <more> <v_down> [<please>]) {intent=volume_down};
