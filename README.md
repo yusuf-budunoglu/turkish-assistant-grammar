@@ -6,7 +6,10 @@ A morphology-aware JSGF grammar for Turkish voice-assistant commands, an LLM-aug
 
 The work follows the job of a computational linguist on a voice assistant: write natural-language grammars for a language, build language resources and annotated test sets, add data from an LLM, and measure the grammar against how people actually speak.
 
-**Linguistic notes with glossed examples:** [`docs/linguistics.md`](docs/linguistics.md)
+**Docs:**
+- [`docs/linguistics.md`](docs/linguistics.md): the Turkish phenomena the grammar models, with glossed examples
+- [`docs/annotation-guidelines.md`](docs/annotation-guidelines.md): how intents, slots, time expressions and naturalness are labelled
+- [`docs/localization-suffixes.md`](docs/localization-suffixes.md): Turkish suffixes after placeholders in localized strings, with an audit of a real product's Turkish UI
 
 ## Try it
 
@@ -31,10 +34,11 @@ The second sentence is rejected on purpose: *akşam* 'evening' does not combine 
 | Grammars | `grammars/*.jsgf` | Four domains: alarm, weather, call and message, music. Hand-written; `grammars_v1/` keeps the first version |
 | JSGF engine | `tagrammar/jsgf.py` | Small JSGF reader: imports, alternatives, optional items, tags. Expands a grammar into every sentence it accepts, with intent and slot annotation from the tags |
 | Parser | `tagrammar/parse.py` | Command-line parser: intent and slots for a sentence, or the closest accepted sentences and unknown words when it is rejected |
+| Placeholder filling | `tagrammar/fill.py` | Fills `{name:dat}`, `{city:loc}`, `{name:q}` in UI strings with the right suffix for the value: Burak'a, Kars'ta, Onur mu, 4'te |
 | Normalization | `tagrammar/normalize.py` | Speech-like text: Turkish lowercase, no punctuation or apostrophes, numbers to words with their suffix (`7'de` → `yedide`, `4'e` → `dörde`, `7:30'a` → `yedi buçuğa`) |
 | Augmentation | `scripts/augment.py` | Samples 59 seed commands from the v1 grammar and asks an LLM for 6 natural spoken paraphrases each |
 | Evaluation | `scripts/evaluate.py`, `scripts/report.py` | Checks each paraphrase against a grammar and sorts every miss into a category |
-| Tests | `tests/` | 107 pytest tests: inflection, normalization, JSGF parsing, no ambiguous annotations, accepted and rejected sentences |
+| Tests | `tests/` | 134 pytest tests: inflection, placeholder filling, normalization, JSGF parsing, no ambiguous annotations, accepted and rejected sentences |
 
 ## Turkish morphology the grammar handles
 
